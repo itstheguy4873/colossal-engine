@@ -20,6 +20,9 @@
   </p>
 </div>
 
+> [!WARNING]
+> Colossal Engine isn't in active development. Don't expect any new features or bugfixes for a while.
+
 ## About
 
 Colossal is a standalone 2D and 3D game engine for Roblox developers.
@@ -46,7 +49,7 @@ npm run build
 
 ## Project Status
 
-Colossal Engine is currently in active development, and many features and APIs won't be settled until the first release.
+Colossal Engine is a solo project, and it's not in active development anymore. I've decided to take a break to work on other projects, but I might revisit this someday.
 
 ## Credits
 
