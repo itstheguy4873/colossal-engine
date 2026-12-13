@@ -21,7 +21,7 @@
 </div>
 
 > [!WARNING]
-> Colossal Engine isn't in active development. Don't expect any new features or bugfixes for a while.
+> Colossal Engine is being rewritten, and will not have any new commits for a while.
 
 ## About
 
@@ -49,7 +49,7 @@ npm run build
 
 ## Project Status
 
-Colossal Engine is a solo project, and it's not in active development anymore. I've decided to take a break to work on other projects, but I might revisit this someday.
+Colossal Engine is being rewritten in C# and Godot. Commits won't be made until the first prerelease of the rewritten version.
 
 ## Credits
 
