@@ -181,4 +181,16 @@ export abstract class Instance {
 	public IsAncestorOf(descendant: Instance): boolean {
 		return descendant.IsDescendantOf(this);
 	}
+
+	public GetFullName(): string {
+		const Names: string[] = [];
+		let current: Instance | null = this;
+
+		while (current) {
+			Names.unshift(current.Name);
+			current = current.Parent;
+		}
+
+		return Names.join(".");
+	}
 }

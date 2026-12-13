@@ -28,6 +28,7 @@ export { Signal, Connection } from "./datatypes/Signal";
 export type { ConnectionCallback } from "./datatypes/Signal";
 
 export { PartType } from "./enums/PartType";
+export { ScriptLanguage } from "./enums/ScriptLanguage";
 
 export type { IAudio } from "./backend/interfaces/IAudio";
 export type { IBackend } from "./backend/interfaces/IBackend";

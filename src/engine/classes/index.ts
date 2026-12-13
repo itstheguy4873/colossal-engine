@@ -26,3 +26,4 @@ export * from "./SourceContainer";
 export * from "./Script";
 export * from "./LocalScript";
 export * from "./ModuleScript";
+export * from "./ScriptContext";
