@@ -49,7 +49,7 @@ npm run build
 
 ## Project Status
 
-Colossal Engine is being rewritten in C# and Godot. Commits won't be made until the first prerelease of the rewritten version.
+Colossal Engine is being rewritten in C++. Commits won't be made until the first prerelease of the rewritten version.
 
 ## Credits
 
